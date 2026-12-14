@@ -30,12 +30,13 @@
       "ws": ">=8.18.0",
       "picomatch": ">=4.0.4",
       "esbuild": ">=0.25.11",
-      "vite": ">=7.3.6",
+      "vite": "~8.1.6",
       "postcss": ">=8.5.18",
       "brace-expansion@1": "1.1.16",
       "brace-expansion@2": "2.1.2",
       "brace-expansion@5": "5.0.8",
-      "react-router": "7.16.0",
+      "react-router": "^7.18.0",
+      "browserslist": ">=4.28.7",
       "baseline-browser-mapping": "2.10.43",
       "adm-zip": ">=0.5.16"
     }
